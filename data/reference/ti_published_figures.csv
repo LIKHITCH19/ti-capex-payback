@@ -1,0 +1,24 @@
+period,metric,value_musd,source_document,source_url
+FY2023,capex,5071,TI Q4 2024 free cash flow reconciliation,https://investor.ti.com/static-files/ba1e71be-59d6-4f08-a23a-55127ca06ec1
+FY2024,capex,4820,TI Q4 2024 free cash flow reconciliation,https://investor.ti.com/static-files/ba1e71be-59d6-4f08-a23a-55127ca06ec1
+FY2025,capex,4550,TI Q4 2025 earnings release,https://ti.com/about-ti/newsroom/news-releases/2026/2026-01-27-ti-reports-q4-2025-and-2025-financial-results-and-shareholder-returns.html
+FY2025,operating_cash_flow,7153,TI Q4 2025 earnings release,https://ti.com/about-ti/newsroom/news-releases/2026/2026-01-27-ti-reports-q4-2025-and-2025-financial-results-and-shareholder-returns.html
+2024Q1,capex,1248,TI Q1 2024 free cash flow reconciliation,https://investor.ti.com/static-files/de864305-3795-480f-9b9c-709de3ddaa56
+2025Q2,capex,1305,TI Q2 2025 free cash flow reconciliation,https://investor.ti.com/static-files/a633b596-6367-4cc0-8c9e-38d5b53c9c22
+2025Q3,capex,1197,TI Q3 2025 free cash flow reconciliation,https://investor.ti.com/static-files/17ffff92-d759-4805-8407-7bafbbcc9d5c
+2025Q4,capex,925,TI Q4 2025 earnings release,https://ti.com/about-ti/newsroom/news-releases/2026/2026-01-27-ti-reports-q4-2025-and-2025-financial-results-and-shareholder-returns.html
+2026Q1,capex,676,TI Q1 2026 free cash flow reconciliation,https://investor.ti.com/static-files/15ec40ec-b58e-47e7-b795-8070a9baf1f0
+2026Q2,capex,514,TI Q2 2026 free cash flow reconciliation,https://investor.ti.com/static-files/6e4d3d1c-4c9d-4bc4-aab3-4675528068f6
+2026Q1,chips_proceeds,555,TI Q1 2026 free cash flow reconciliation,https://investor.ti.com/static-files/15ec40ec-b58e-47e7-b795-8070a9baf1f0
+2026Q2,chips_proceeds,549,TI Q2 2026 free cash flow reconciliation,https://investor.ti.com/static-files/6e4d3d1c-4c9d-4bc4-aab3-4675528068f6
+2026Q3,capex,463,TI Q3 2026 earnings release,https://investingnews.com/ti-reports-third-quarter-2026-financial-results-and-shareholder-returns/
+2026Q3,chips_proceeds,0,TI Q3 2026 earnings release,https://investingnews.com/ti-reports-third-quarter-2026-financial-results-and-shareholder-returns/
+2025Q3,chips_proceeds,75,TI Q3 2026 earnings release (prior-year column),https://investingnews.com/ti-reports-third-quarter-2026-financial-results-and-shareholder-returns/
+TTM2026Q3,operating_cash_flow,9896,"TI Form 10-Q for Q3 2026, free cash flow reconciliation",https://www.sec.gov/Archives/edgar/data/0000097476/000009747626000169/txn-20260930.htm
+TTM2026Q3,chips_proceeds,1104,"TI Form 10-Q for Q3 2026, free cash flow reconciliation",https://www.sec.gov/Archives/edgar/data/0000097476/000009747626000169/txn-20260930.htm
+TTM2025Q3,chips_proceeds,335,"TI Form 10-Q for Q3 2026, free cash flow reconciliation",https://www.sec.gov/Archives/edgar/data/0000097476/000009747626000169/txn-20260930.htm
+TTM2026Q3,free_cash_flow,8422,"TI Form 10-Q for Q3 2026, free cash flow reconciliation",https://www.sec.gov/Archives/edgar/data/0000097476/000009747626000169/txn-20260930.htm
+TTM2025Q2,chips_proceeds,260,"TI Form 10-Q for Q2 2026, free cash flow reconciliation",https://www.sec.gov/Archives/edgar/data/0000097476/000009747626000152/txn-20260630.htm
+2026Q4,revenue_guidance_low,5800,"TI Q3 2026 earnings release, Q4 outlook",https://www.ariva.de/news/ti-reports-third-quarter-2026-financial-results-and-12177066
+2026Q4,revenue_guidance_high,6300,"TI Q3 2026 earnings release, Q4 outlook",https://www.ariva.de/news/ti-reports-third-quarter-2026-financial-results-and-12177066
+2026Q3,diluted_shares_m,921,TI Q3 2026 earnings release,https://www.placera.se/telegram/avanza/39_2ab1a460-89f0-473a-96b0-442256065481.html

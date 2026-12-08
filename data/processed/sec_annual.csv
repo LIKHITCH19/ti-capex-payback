@@ -1,0 +1,430 @@
+ticker,fiscal_year,period_end,metric,value,tag,accession,filed,company
+ADI,2015,2015-10-31,capex,153960000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-17-000144,2017-11-22,Analog Devices
+ADI,2016,2016-10-29,capex,127397000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-18-000126,2018-11-27,Analog Devices
+ADI,2017,2017-10-28,capex,204098000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-19-000144,2019-11-26,Analog Devices
+ADI,2018,2018-11-03,capex,254876000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-20-000156,2020-11-24,Analog Devices
+ADI,2019,2019-11-02,capex,275372000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-21-000294,2021-12-03,Analog Devices
+ADI,2020,2020-10-31,capex,165692000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-22-000250,2022-11-22,Analog Devices
+ADI,2021,2021-10-30,capex,343676000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-23-000203,2023-11-21,Analog Devices
+ADI,2022,2022-10-29,capex,699308000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-24-000204,2024-11-26,Analog Devices
+ADI,2023,2023-10-28,capex,1261463000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-25-000153,2025-11-25,Analog Devices
+ADI,2024,2024-11-02,capex,730463000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2025,2025-11-01,capex,533552000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2026,2026-10-31,capex,732910000,PaymentsToAcquirePropertyPlantAndEquipment,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2016,2016-10-29,cost_of_revenue,1194236000,CostOfGoodsAndServicesSold,0000006281-18-000126,2018-11-27,Analog Devices
+ADI,2017,2017-10-28,cost_of_revenue,2078113000,CostOfGoodsAndServicesSold,0000006281-19-000144,2019-11-26,Analog Devices
+ADI,2018,2018-11-03,cost_of_revenue,1974293000,CostOfGoodsAndServicesSold,0000006281-20-000156,2020-11-24,Analog Devices
+ADI,2019,2019-11-02,cost_of_revenue,1977315000,CostOfGoodsAndServicesSold,0000006281-21-000294,2021-12-03,Analog Devices
+ADI,2020,2020-10-31,cost_of_revenue,1912578000,CostOfGoodsAndServicesSold,0000006281-22-000250,2022-11-22,Analog Devices
+ADI,2021,2021-10-30,cost_of_revenue,2793274000,CostOfGoodsAndServicesSold,0000006281-23-000203,2023-11-21,Analog Devices
+ADI,2022,2022-10-29,cost_of_revenue,4481479000,CostOfGoodsAndServicesSold,0000006281-24-000204,2024-11-26,Analog Devices
+ADI,2023,2023-10-28,cost_of_revenue,4428321000,CostOfGoodsAndServicesSold,0000006281-25-000153,2025-11-25,Analog Devices
+ADI,2024,2024-11-02,cost_of_revenue,4045814000,CostOfGoodsAndServicesSold,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2025,2025-11-01,cost_of_revenue,4246229000,CostOfGoodsAndServicesSold,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2026,2026-10-31,cost_of_revenue,4954009000,CostOfGoodsAndServicesSold,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2015,2015-10-31,depreciation,130147000,Depreciation,0000006281-17-000144,2017-11-22,Analog Devices
+ADI,2016,2016-10-29,depreciation,134540000,Depreciation,0000006281-18-000126,2018-11-27,Analog Devices
+ADI,2017,2017-10-28,depreciation,194666000,Depreciation,0000006281-19-000144,2019-11-26,Analog Devices
+ADI,2018,2018-11-03,depreciation,228525000,Depreciation,0000006281-20-000156,2020-11-24,Analog Devices
+ADI,2019,2019-11-02,depreciation,240677000,Depreciation,0000006281-21-000294,2021-12-03,Analog Devices
+ADI,2020,2020-10-31,depreciation,233775000,Depreciation,0000006281-22-000250,2022-11-22,Analog Devices
+ADI,2021,2021-10-30,depreciation,231275000,Depreciation,0000006281-23-000203,2023-11-21,Analog Devices
+ADI,2022,2022-10-29,depreciation,283338000,Depreciation,0000006281-24-000204,2024-11-26,Analog Devices
+ADI,2023,2023-10-28,depreciation,334704000,Depreciation,0000006281-25-000153,2025-11-25,Analog Devices
+ADI,2024,2024-11-02,depreciation,362771000,Depreciation,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2025,2025-11-01,depreciation,406801000,Depreciation,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2026,2026-10-31,depreciation,422637000,Depreciation,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2015,2015-10-31,diluted_shares,316872000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-17-000144,2017-11-22,Analog Devices
+ADI,2016,2016-10-29,diluted_shares,312308000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-18-000126,2018-11-27,Analog Devices
+ADI,2017,2017-10-28,diluted_shares,350484000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-19-000144,2019-11-26,Analog Devices
+ADI,2018,2018-11-03,diluted_shares,374938000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-20-000156,2020-11-24,Analog Devices
+ADI,2019,2019-11-02,diluted_shares,372871000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-21-000294,2021-12-03,Analog Devices
+ADI,2020,2020-10-31,diluted_shares,371973000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-22-000250,2022-11-22,Analog Devices
+ADI,2021,2021-10-30,diluted_shares,401288000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-23-000203,2023-11-21,Analog Devices
+ADI,2022,2022-10-29,diluted_shares,523178000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-24-000204,2024-11-26,Analog Devices
+ADI,2023,2023-10-28,diluted_shares,505959000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-25-000153,2025-11-25,Analog Devices
+ADI,2024,2024-11-02,diluted_shares,498697000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2025,2025-11-01,diluted_shares,496709000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2026,2026-10-31,diluted_shares,489251000,WeightedAverageNumberOfDilutedSharesOutstanding,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2015,2015-10-31,gross_profit,2259262000,GrossProfit,0000006281-17-000144,2017-11-22,Analog Devices
+ADI,2016,2016-10-29,gross_profit,2227173000,GrossProfit,0000006281-18-000126,2018-11-27,Analog Devices
+ADI,2017,2017-10-28,gross_profit,3168241000,GrossProfit,0000006281-19-000144,2019-11-26,Analog Devices
+ADI,2018,2018-11-03,gross_profit,4250396000,GrossProfit,0000006281-20-000156,2020-11-24,Analog Devices
+ADI,2019,2019-11-02,gross_profit,4013750000,GrossProfit,0000006281-21-000294,2021-12-03,Analog Devices
+ADI,2020,2020-10-31,gross_profit,3690478000,GrossProfit,0000006281-22-000250,2022-11-22,Analog Devices
+ADI,2021,2021-10-30,gross_profit,4525012000,GrossProfit,0000006281-23-000203,2023-11-21,Analog Devices
+ADI,2022,2022-10-29,gross_profit,7532474000,GrossProfit,0000006281-24-000204,2024-11-26,Analog Devices
+ADI,2023,2023-10-28,gross_profit,7877218000,GrossProfit,0000006281-25-000153,2025-11-25,Analog Devices
+ADI,2024,2024-11-02,gross_profit,5381343000,GrossProfit,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2025,2025-11-01,gross_profit,6773478000,GrossProfit,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2026,2026-10-31,gross_profit,10225038000,GrossProfit,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2015,2015-10-31,operating_cash_flow,907798000,NetCashProvidedByUsedInOperatingActivities,0000006281-17-000144,2017-11-22,Analog Devices
+ADI,2016,2016-10-29,operating_cash_flow,1291348000,NetCashProvidedByUsedInOperatingActivities,0000006281-18-000126,2018-11-27,Analog Devices
+ADI,2017,2017-10-28,operating_cash_flow,1154365000,NetCashProvidedByUsedInOperatingActivities,0000006281-19-000144,2019-11-26,Analog Devices
+ADI,2018,2018-11-03,operating_cash_flow,2442361000,NetCashProvidedByUsedInOperatingActivities,0000006281-20-000156,2020-11-24,Analog Devices
+ADI,2019,2019-11-02,operating_cash_flow,2253100000,NetCashProvidedByUsedInOperatingActivities,0000006281-21-000294,2021-12-03,Analog Devices
+ADI,2020,2020-10-31,operating_cash_flow,2008487000,NetCashProvidedByUsedInOperatingActivities,0000006281-22-000250,2022-11-22,Analog Devices
+ADI,2021,2021-10-30,operating_cash_flow,2735069000,NetCashProvidedByUsedInOperatingActivities,0000006281-23-000203,2023-11-21,Analog Devices
+ADI,2022,2022-10-29,operating_cash_flow,4475402000,NetCashProvidedByUsedInOperatingActivities,0000006281-24-000204,2024-11-26,Analog Devices
+ADI,2023,2023-10-28,operating_cash_flow,4817634000,NetCashProvidedByUsedInOperatingActivities,0000006281-25-000153,2025-11-25,Analog Devices
+ADI,2024,2024-11-02,operating_cash_flow,3852529000,NetCashProvidedByUsedInOperatingActivities,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2025,2025-11-01,operating_cash_flow,4812202000,NetCashProvidedByUsedInOperatingActivities,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2026,2026-10-31,operating_cash_flow,6185545000,NetCashProvidedByUsedInOperatingActivities,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2015,2015-10-31,ppe_net,644110000,PropertyPlantAndEquipmentNet,0000006281-17-000144,2017-11-22,Analog Devices
+ADI,2016,2016-10-29,ppe_net,636116000,PropertyPlantAndEquipmentNet,0000006281-18-000126,2018-11-27,Analog Devices
+ADI,2017,2017-10-28,ppe_net,1107304000,PropertyPlantAndEquipmentNet,0000006281-19-000144,2019-11-26,Analog Devices
+ADI,2018,2018-11-03,ppe_net,1154328000,PropertyPlantAndEquipmentNet,0000006281-20-000156,2020-11-24,Analog Devices
+ADI,2019,2019-11-02,ppe_net,1219989000,PropertyPlantAndEquipmentNet,0000006281-21-000294,2021-12-03,Analog Devices
+ADI,2020,2020-10-31,ppe_net,1120561000,PropertyPlantAndEquipmentNet,0000006281-22-000250,2022-11-22,Analog Devices
+ADI,2021,2021-10-30,ppe_net,1979051000,PropertyPlantAndEquipmentNet,0000006281-23-000203,2023-11-21,Analog Devices
+ADI,2022,2022-10-29,ppe_net,2401304000,PropertyPlantAndEquipmentNet,0000006281-24-000204,2024-11-26,Analog Devices
+ADI,2023,2023-10-28,ppe_net,3219157000,PropertyPlantAndEquipmentNet,0000006281-25-000153,2025-11-25,Analog Devices
+ADI,2024,2024-11-02,ppe_net,3415550000,PropertyPlantAndEquipmentNet,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2025,2025-11-01,ppe_net,3315696000,PropertyPlantAndEquipmentNet,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2026,2026-10-31,ppe_net,3537488000,PropertyPlantAndEquipmentNet,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2016,2016-10-29,revenue,3421409000,Revenues,0000006281-18-000126,2018-11-27,Analog Devices
+ADI,2017,2017-10-28,revenue,5246354000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-19-000144,2019-11-26,Analog Devices
+ADI,2018,2018-11-03,revenue,6224689000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-20-000156,2020-11-24,Analog Devices
+ADI,2019,2019-11-02,revenue,5991065000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-21-000294,2021-12-03,Analog Devices
+ADI,2020,2020-10-31,revenue,5603056000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-22-000250,2022-11-22,Analog Devices
+ADI,2021,2021-10-30,revenue,7318286000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-23-000203,2023-11-21,Analog Devices
+ADI,2022,2022-10-29,revenue,12013953000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-24-000204,2024-11-26,Analog Devices
+ADI,2023,2023-10-28,revenue,12305539000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-25-000153,2025-11-25,Analog Devices
+ADI,2024,2024-11-02,revenue,9427157000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2025,2025-11-01,revenue,11019707000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-26-000089,2026-11-24,Analog Devices
+ADI,2026,2026-10-31,revenue,15179047000,RevenueFromContractWithCustomerExcludingAssessedTax,0000006281-26-000089,2026-11-24,Analog Devices
+MCHP,2015,2015-03-31,capex,6663000,PaymentsToAcquireProductiveAssets,0000827054-17-000098,2017-05-30,Microchip Technology
+MCHP,2016,2016-03-31,capex,7100000,PaymentsToAcquireProductiveAssets,0001628280-18-006982,2018-05-18,Microchip Technology
+MCHP,2017,2017-03-31,capex,10200000,PaymentsToAcquireProductiveAssets,0000827054-19-000143,2019-05-30,Microchip Technology
+MCHP,2018,2018-03-31,capex,206800000,PaymentsToAcquirePropertyPlantAndEquipment,0000827054-20-000119,2020-05-22,Microchip Technology
+MCHP,2019,2019-03-31,capex,228900000,PaymentsToAcquirePropertyPlantAndEquipment,0000827054-21-000106,2021-05-18,Microchip Technology
+MCHP,2020,2020-03-31,capex,67600000,PaymentsToAcquirePropertyPlantAndEquipment,0000827054-22-000094,2022-05-20,Microchip Technology
+MCHP,2021,2021-03-31,capex,92600000,PaymentsToAcquirePropertyPlantAndEquipment,0000827054-23-000080,2023-05-25,Microchip Technology
+MCHP,2022,2022-03-31,capex,370100000,PaymentsToAcquirePropertyPlantAndEquipment,0000827054-24-000098,2024-05-23,Microchip Technology
+MCHP,2023,2023-03-31,capex,486200000,PaymentsToAcquirePropertyPlantAndEquipment,0000827054-25-000077,2025-05-23,Microchip Technology
+MCHP,2024,2024-03-31,capex,285100000,PaymentsToAcquirePropertyPlantAndEquipment,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2025,2025-03-31,capex,126000000,PaymentsToAcquirePropertyPlantAndEquipment,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2026,2026-03-31,capex,91100000,PaymentsToAcquirePropertyPlantAndEquipment,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2017,2017-03-31,cost_of_revenue,1650600000,CostOfRevenue,0000827054-19-000143,2019-05-30,Microchip Technology
+MCHP,2018,2018-03-31,cost_of_revenue,1560100000,CostOfRevenue,0000827054-20-000119,2020-05-22,Microchip Technology
+MCHP,2019,2019-03-31,cost_of_revenue,2418200000,CostOfRevenue,0000827054-21-000106,2021-05-18,Microchip Technology
+MCHP,2020,2020-03-31,cost_of_revenue,2032100000,CostOfRevenue,0000827054-22-000094,2022-05-20,Microchip Technology
+MCHP,2021,2021-03-31,cost_of_revenue,2059600000,CostOfRevenue,0000827054-23-000080,2023-05-25,Microchip Technology
+MCHP,2022,2022-03-31,cost_of_revenue,2371300000,CostOfRevenue,0000827054-24-000098,2024-05-23,Microchip Technology
+MCHP,2023,2023-03-31,cost_of_revenue,2740800000,CostOfRevenue,0000827054-25-000077,2025-05-23,Microchip Technology
+MCHP,2024,2024-03-31,cost_of_revenue,2638700000,CostOfRevenue,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2025,2025-03-31,cost_of_revenue,1933700000,CostOfRevenue,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2026,2026-03-31,cost_of_revenue,1992000000,CostOfRevenue,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2015,2015-03-31,depreciation,97300000,Depreciation,0000827054-17-000098,2017-05-30,Microchip Technology
+MCHP,2016,2016-03-31,depreciation,103900000,Depreciation,0001628280-18-006982,2018-05-18,Microchip Technology
+MCHP,2017,2017-03-31,depreciation,122900000,Depreciation,0000827054-19-000143,2019-05-30,Microchip Technology
+MCHP,2018,2018-03-31,depreciation,123700000,Depreciation,0000827054-20-000119,2020-05-22,Microchip Technology
+MCHP,2019,2019-03-31,depreciation,180600000,Depreciation,0000827054-21-000106,2021-05-18,Microchip Technology
+MCHP,2020,2020-03-31,depreciation,168900000,Depreciation,0000827054-22-000094,2022-05-20,Microchip Technology
+MCHP,2021,2021-03-31,depreciation,160600000,Depreciation,0000827054-23-000080,2023-05-25,Microchip Technology
+MCHP,2022,2022-03-31,depreciation,209100000,Depreciation,0000827054-24-000098,2024-05-23,Microchip Technology
+MCHP,2023,2023-03-31,depreciation,244700000,Depreciation,0000827054-25-000077,2025-05-23,Microchip Technology
+MCHP,2024,2024-03-31,depreciation,190400000,Depreciation,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2025,2025-03-31,depreciation,165800000,Depreciation,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2026,2026-03-31,depreciation,155000000,Depreciation,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2015,2015-03-31,diluted_shares,223561000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-17-000098,2017-05-30,Microchip Technology
+MCHP,2016,2016-03-31,diluted_shares,217400000,WeightedAverageNumberOfDilutedSharesOutstanding,0001628280-18-006982,2018-05-18,Microchip Technology
+MCHP,2017,2017-03-31,diluted_shares,234800000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-19-000143,2019-05-30,Microchip Technology
+MCHP,2018,2018-03-31,diluted_shares,248900000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-20-000119,2020-05-22,Microchip Technology
+MCHP,2019,2019-03-31,diluted_shares,249900000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-21-000106,2021-05-18,Microchip Technology
+MCHP,2020,2020-03-31,diluted_shares,512400000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-22-000094,2022-05-20,Microchip Technology
+MCHP,2021,2021-03-31,diluted_shares,541200000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-23-000080,2023-05-25,Microchip Technology
+MCHP,2022,2022-03-31,diluted_shares,565900000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-24-000098,2024-05-23,Microchip Technology
+MCHP,2023,2023-03-31,diluted_shares,557300000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-25-000077,2025-05-23,Microchip Technology
+MCHP,2024,2024-03-31,diluted_shares,548000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2025,2025-03-31,diluted_shares,537300000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2026,2026-03-31,diluted_shares,545200000,WeightedAverageNumberOfDilutedSharesOutstanding,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2015,2015-03-31,gross_profit,1229564000,GrossProfit,0000827054-17-000098,2017-05-30,Microchip Technology
+MCHP,2016,2016-03-31,gross_profit,1205500000,GrossProfit,0001628280-18-006982,2018-05-18,Microchip Technology
+MCHP,2017,2017-03-31,gross_profit,1757200000,GrossProfit,0000827054-19-000143,2019-05-30,Microchip Technology
+MCHP,2018,2018-03-31,gross_profit,2420700000,GrossProfit,0000827054-20-000119,2020-05-22,Microchip Technology
+MCHP,2019,2019-03-31,gross_profit,2931300000,GrossProfit,0000827054-21-000106,2021-05-18,Microchip Technology
+MCHP,2020,2020-03-31,gross_profit,3242100000,GrossProfit,0000827054-22-000094,2022-05-20,Microchip Technology
+MCHP,2021,2021-03-31,gross_profit,3378800000,GrossProfit,0000827054-23-000080,2023-05-25,Microchip Technology
+MCHP,2022,2022-03-31,gross_profit,4449600000,GrossProfit,0000827054-24-000098,2024-05-23,Microchip Technology
+MCHP,2023,2023-03-31,gross_profit,5697900000,GrossProfit,0000827054-25-000077,2025-05-23,Microchip Technology
+MCHP,2024,2024-03-31,gross_profit,4995700000,GrossProfit,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2025,2025-03-31,gross_profit,2467900000,GrossProfit,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2026,2026-03-31,gross_profit,2721100000,GrossProfit,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2018,2018-03-31,operating_cash_flow,1419600000,NetCashProvidedByUsedInOperatingActivities,0000827054-20-000119,2020-05-22,Microchip Technology
+MCHP,2019,2019-03-31,operating_cash_flow,1674800000,NetCashProvidedByUsedInOperatingActivities,0000827054-21-000106,2021-05-18,Microchip Technology
+MCHP,2020,2020-03-31,operating_cash_flow,1543800000,NetCashProvidedByUsedInOperatingActivities,0000827054-22-000094,2022-05-20,Microchip Technology
+MCHP,2021,2021-03-31,operating_cash_flow,1916500000,NetCashProvidedByUsedInOperatingActivities,0000827054-23-000080,2023-05-25,Microchip Technology
+MCHP,2022,2022-03-31,operating_cash_flow,2842700000,NetCashProvidedByUsedInOperatingActivities,0000827054-24-000098,2024-05-23,Microchip Technology
+MCHP,2023,2023-03-31,operating_cash_flow,3621000000,NetCashProvidedByUsedInOperatingActivities,0000827054-25-000077,2025-05-23,Microchip Technology
+MCHP,2024,2024-03-31,operating_cash_flow,2892700000,NetCashProvidedByUsedInOperatingActivities,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2025,2025-03-31,operating_cash_flow,898100000,NetCashProvidedByUsedInOperatingActivities,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2026,2026-03-31,operating_cash_flow,962100000,NetCashProvidedByUsedInOperatingActivities,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2015,2015-03-31,ppe_net,581572000,PropertyPlantAndEquipmentNet,0000827054-16-000344,2016-05-24,Microchip Technology
+MCHP,2016,2016-03-31,ppe_net,609396000,PropertyPlantAndEquipmentNet,0000827054-17-000098,2017-05-30,Microchip Technology
+MCHP,2017,2017-03-31,ppe_net,683300000,PropertyPlantAndEquipmentNet,0001628280-18-006982,2018-05-18,Microchip Technology
+MCHP,2018,2018-03-31,ppe_net,767900000,PropertyPlantAndEquipmentNet,0000827054-19-000143,2019-05-30,Microchip Technology
+MCHP,2019,2019-03-31,ppe_net,996700000,PropertyPlantAndEquipmentNet,0000827054-20-000119,2020-05-22,Microchip Technology
+MCHP,2020,2020-03-31,ppe_net,876100000,PropertyPlantAndEquipmentNet,0000827054-21-000106,2021-05-18,Microchip Technology
+MCHP,2021,2021-03-31,ppe_net,854700000,PropertyPlantAndEquipmentNet,0000827054-22-000094,2022-05-20,Microchip Technology
+MCHP,2022,2022-03-31,ppe_net,967900000,PropertyPlantAndEquipmentNet,0000827054-23-000080,2023-05-25,Microchip Technology
+MCHP,2023,2023-03-31,ppe_net,1177900000,PropertyPlantAndEquipmentNet,0000827054-24-000098,2024-05-23,Microchip Technology
+MCHP,2024,2024-03-31,ppe_net,1194600000,PropertyPlantAndEquipmentNet,0000827054-25-000077,2025-05-23,Microchip Technology
+MCHP,2025,2025-03-31,ppe_net,1183700000,PropertyPlantAndEquipmentNet,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2026,2026-03-31,ppe_net,1106700000,PropertyPlantAndEquipmentNet,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2017,2017-03-31,revenue,3407800000,Revenues,0000827054-19-000143,2019-05-30,Microchip Technology
+MCHP,2018,2018-03-31,revenue,3980800000,RevenueFromContractWithCustomerExcludingAssessedTax,0000827054-20-000119,2020-05-22,Microchip Technology
+MCHP,2019,2019-03-31,revenue,5349500000,RevenueFromContractWithCustomerExcludingAssessedTax,0000827054-21-000106,2021-05-18,Microchip Technology
+MCHP,2020,2020-03-31,revenue,5274200000,RevenueFromContractWithCustomerExcludingAssessedTax,0000827054-22-000094,2022-05-20,Microchip Technology
+MCHP,2021,2021-03-31,revenue,5438400000,RevenueFromContractWithCustomerExcludingAssessedTax,0000827054-23-000080,2023-05-25,Microchip Technology
+MCHP,2022,2022-03-31,revenue,6820900000,RevenueFromContractWithCustomerExcludingAssessedTax,0000827054-24-000098,2024-05-23,Microchip Technology
+MCHP,2023,2023-03-31,revenue,8438700000,RevenueFromContractWithCustomerExcludingAssessedTax,0000827054-25-000077,2025-05-23,Microchip Technology
+MCHP,2024,2024-03-31,revenue,7634400000,RevenueFromContractWithCustomerExcludingAssessedTax,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2025,2025-03-31,revenue,4401600000,RevenueFromContractWithCustomerExcludingAssessedTax,0000827054-26-000016,2026-05-21,Microchip Technology
+MCHP,2026,2026-03-31,revenue,4713100000,RevenueFromContractWithCustomerExcludingAssessedTax,0000827054-26-000016,2026-05-21,Microchip Technology
+NXPI,2017,2017-12-31,capex,552000000,PaymentsToAcquirePropertyPlantAndEquipment,0001413447-20-000009,2020-02-27,NXP Semiconductors
+NXPI,2018,2018-12-31,capex,611000000,PaymentsToAcquirePropertyPlantAndEquipment,0001413447-21-000011,2021-02-25,NXP Semiconductors
+NXPI,2019,2019-12-31,capex,526000000,PaymentsToAcquirePropertyPlantAndEquipment,0001413447-22-000008,2022-02-24,NXP Semiconductors
+NXPI,2020,2020-12-31,capex,392000000,PaymentsToAcquirePropertyPlantAndEquipment,0001413447-23-000006,2023-03-01,NXP Semiconductors
+NXPI,2021,2021-12-31,capex,767000000,PaymentsToAcquirePropertyPlantAndEquipment,0001413447-24-000013,2024-02-22,NXP Semiconductors
+NXPI,2022,2022-12-31,capex,1063000000,PaymentsToAcquirePropertyPlantAndEquipment,0001413447-25-000019,2025-02-20,NXP Semiconductors
+NXPI,2023,2023-12-31,capex,827000000,PaymentsToAcquirePropertyPlantAndEquipment,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2024,2024-12-31,capex,727000000,PaymentsToAcquirePropertyPlantAndEquipment,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2025,2025-12-31,capex,397000000,PaymentsToAcquirePropertyPlantAndEquipment,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2017,2017-12-31,cost_of_revenue,4637000000,CostOfRevenue,0001413447-20-000009,2020-02-27,NXP Semiconductors
+NXPI,2018,2018-12-31,cost_of_revenue,4556000000,CostOfRevenue,0001413447-21-000011,2021-02-25,NXP Semiconductors
+NXPI,2019,2019-12-31,cost_of_revenue,4259000000,CostOfRevenue,0001413447-22-000008,2022-02-24,NXP Semiconductors
+NXPI,2020,2020-12-31,cost_of_revenue,4377000000,CostOfRevenue,0001413447-23-000006,2023-03-01,NXP Semiconductors
+NXPI,2021,2021-12-31,cost_of_revenue,4996000000,CostOfRevenue,0001413447-24-000013,2024-02-22,NXP Semiconductors
+NXPI,2022,2022-12-31,cost_of_revenue,5688000000,CostOfRevenue,0001413447-25-000019,2025-02-20,NXP Semiconductors
+NXPI,2023,2023-12-31,cost_of_revenue,5723000000,CostOfRevenue,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2024,2024-12-31,cost_of_revenue,5495000000,CostOfRevenue,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2025,2025-12-31,cost_of_revenue,5553000000,CostOfRevenue,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2017,2017-12-31,depreciation,611000000,Depreciation,0001413447-20-000009,2020-02-27,NXP Semiconductors
+NXPI,2018,2018-12-31,depreciation,478000000,Depreciation,0001413447-21-000011,2021-02-25,NXP Semiconductors
+NXPI,2019,2019-12-31,depreciation,518000000,Depreciation,0001413447-22-000008,2022-02-24,NXP Semiconductors
+NXPI,2020,2020-12-31,depreciation,547000000,Depreciation,0001413447-23-000006,2023-03-01,NXP Semiconductors
+NXPI,2021,2021-12-31,depreciation,551000000,Depreciation,0001413447-24-000013,2024-02-22,NXP Semiconductors
+NXPI,2022,2022-12-31,depreciation,605000000,Depreciation,0001413447-25-000019,2025-02-20,NXP Semiconductors
+NXPI,2023,2023-12-31,depreciation,652000000,Depreciation,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2024,2024-12-31,depreciation,630000000,Depreciation,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2025,2025-12-31,depreciation,560000000,Depreciation,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2017,2017-12-31,diluted_shares,345802000,WeightedAverageNumberOfDilutedSharesOutstanding,0001413447-20-000009,2020-02-27,NXP Semiconductors
+NXPI,2018,2018-12-31,diluted_shares,328606000,WeightedAverageNumberOfDilutedSharesOutstanding,0001413447-21-000011,2021-02-25,NXP Semiconductors
+NXPI,2019,2019-12-31,diluted_shares,285911000,WeightedAverageNumberOfDilutedSharesOutstanding,0001413447-22-000008,2022-02-24,NXP Semiconductors
+NXPI,2020,2020-12-31,diluted_shares,283809000,WeightedAverageNumberOfDilutedSharesOutstanding,0001413447-23-000006,2023-03-01,NXP Semiconductors
+NXPI,2021,2021-12-31,diluted_shares,275646000,WeightedAverageNumberOfDilutedSharesOutstanding,0001413447-24-000013,2024-02-22,NXP Semiconductors
+NXPI,2022,2022-12-31,diluted_shares,264053000,WeightedAverageNumberOfDilutedSharesOutstanding,0001413447-25-000019,2025-02-20,NXP Semiconductors
+NXPI,2023,2023-12-31,diluted_shares,261370000,WeightedAverageNumberOfDilutedSharesOutstanding,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2024,2024-12-31,diluted_shares,257848000,WeightedAverageNumberOfDilutedSharesOutstanding,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2025,2025-12-31,diluted_shares,254331000,WeightedAverageNumberOfDilutedSharesOutstanding,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2017,2017-12-31,gross_profit,4619000000,GrossProfit,0001413447-20-000009,2020-02-27,NXP Semiconductors
+NXPI,2018,2018-12-31,gross_profit,4851000000,GrossProfit,0001413447-21-000011,2021-02-25,NXP Semiconductors
+NXPI,2019,2019-12-31,gross_profit,4618000000,GrossProfit,0001413447-22-000008,2022-02-24,NXP Semiconductors
+NXPI,2020,2020-12-31,gross_profit,4235000000,GrossProfit,0001413447-23-000006,2023-03-01,NXP Semiconductors
+NXPI,2021,2021-12-31,gross_profit,6067000000,GrossProfit,0001413447-24-000013,2024-02-22,NXP Semiconductors
+NXPI,2022,2022-12-31,gross_profit,7517000000,GrossProfit,0001413447-25-000019,2025-02-20,NXP Semiconductors
+NXPI,2023,2023-12-31,gross_profit,7553000000,GrossProfit,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2024,2024-12-31,gross_profit,7119000000,GrossProfit,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2025,2025-12-31,gross_profit,6716000000,GrossProfit,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2017,2017-12-31,operating_cash_flow,2447000000,NetCashProvidedByUsedInOperatingActivities,0001413447-20-000009,2020-02-27,NXP Semiconductors
+NXPI,2018,2018-12-31,operating_cash_flow,4369000000,NetCashProvidedByUsedInOperatingActivities,0001413447-21-000011,2021-02-25,NXP Semiconductors
+NXPI,2019,2019-12-31,operating_cash_flow,2373000000,NetCashProvidedByUsedInOperatingActivities,0001413447-22-000008,2022-02-24,NXP Semiconductors
+NXPI,2020,2020-12-31,operating_cash_flow,2482000000,NetCashProvidedByUsedInOperatingActivities,0001413447-23-000006,2023-03-01,NXP Semiconductors
+NXPI,2021,2021-12-31,operating_cash_flow,3077000000,NetCashProvidedByUsedInOperatingActivities,0001413447-24-000013,2024-02-22,NXP Semiconductors
+NXPI,2022,2022-12-31,operating_cash_flow,3895000000,NetCashProvidedByUsedInOperatingActivities,0001413447-25-000019,2025-02-20,NXP Semiconductors
+NXPI,2023,2023-12-31,operating_cash_flow,3513000000,NetCashProvidedByUsedInOperatingActivities,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2024,2024-12-31,operating_cash_flow,2782000000,NetCashProvidedByUsedInOperatingActivities,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2025,2025-12-31,operating_cash_flow,2820000000,NetCashProvidedByUsedInOperatingActivities,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2017,2017-12-31,ppe_net,2295000000,PropertyPlantAndEquipmentNet,0001413447-20-000009,2020-02-27,NXP Semiconductors
+NXPI,2018,2018-12-31,ppe_net,2436000000,PropertyPlantAndEquipmentNet,0001413447-21-000011,2021-02-25,NXP Semiconductors
+NXPI,2019,2019-12-31,ppe_net,2448000000,PropertyPlantAndEquipmentNet,0001413447-22-000008,2022-02-24,NXP Semiconductors
+NXPI,2020,2020-12-31,ppe_net,2284000000,PropertyPlantAndEquipmentNet,0001413447-23-000006,2023-03-01,NXP Semiconductors
+NXPI,2021,2021-12-31,ppe_net,2635000000,PropertyPlantAndEquipmentNet,0001413447-24-000013,2024-02-22,NXP Semiconductors
+NXPI,2022,2022-12-31,ppe_net,3105000000,PropertyPlantAndEquipmentNet,0001413447-25-000019,2025-02-20,NXP Semiconductors
+NXPI,2023,2023-12-31,ppe_net,3323000000,PropertyPlantAndEquipmentNet,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2024,2024-12-31,ppe_net,3267000000,PropertyPlantAndEquipmentNet,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2025,2025-12-31,ppe_net,2977000000,PropertyPlantAndEquipmentNet,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2017,2017-12-31,revenue,9256000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001413447-20-000009,2020-02-27,NXP Semiconductors
+NXPI,2018,2018-12-31,revenue,9407000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001413447-21-000011,2021-02-25,NXP Semiconductors
+NXPI,2019,2019-12-31,revenue,8877000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001413447-22-000008,2022-02-24,NXP Semiconductors
+NXPI,2020,2020-12-31,revenue,8612000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001413447-23-000006,2023-03-01,NXP Semiconductors
+NXPI,2021,2021-12-31,revenue,11063000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001413447-24-000013,2024-02-22,NXP Semiconductors
+NXPI,2022,2022-12-31,revenue,13205000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001413447-25-000019,2025-02-20,NXP Semiconductors
+NXPI,2023,2023-12-31,revenue,13276000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2024,2024-12-31,revenue,12614000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001413447-26-000008,2026-02-19,NXP Semiconductors
+NXPI,2025,2025-12-31,revenue,12269000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001413447-26-000008,2026-02-19,NXP Semiconductors
+ON,2015,2015-12-31,capex,270800000,PaymentsToAcquirePropertyPlantAndEquipment,0001193125-18-051397,2018-02-21,onsemi
+ON,2016,2016-12-31,capex,210700000,PaymentsToAcquirePropertyPlantAndEquipment,0001193125-19-045025,2019-02-20,onsemi
+ON,2017,2017-12-31,capex,387500000,PaymentsToAcquirePropertyPlantAndEquipment,0001193125-20-041751,2020-02-19,onsemi
+ON,2018,2018-12-31,capex,514800000,PaymentsToAcquirePropertyPlantAndEquipment,0001628280-21-002219,2021-02-16,onsemi
+ON,2019,2019-12-31,capex,534600000,PaymentsToAcquirePropertyPlantAndEquipment,0001628280-22-002416,2022-02-14,onsemi
+ON,2020,2020-12-31,capex,383600000,PaymentsToAcquirePropertyPlantAndEquipment,0001628280-23-002350,2023-02-06,onsemi
+ON,2021,2021-12-31,capex,444600000,PaymentsToAcquirePropertyPlantAndEquipment,0001628280-24-003201,2024-02-05,onsemi
+ON,2022,2022-12-31,capex,1036000000,PaymentsToAcquirePropertyPlantAndEquipment,0001628280-25-004557,2025-02-10,onsemi
+ON,2023,2023-12-31,capex,1539100000,PaymentsToAcquirePropertyPlantAndEquipment,0001097864-26-000006,2026-02-09,onsemi
+ON,2024,2024-12-31,capex,694000000,PaymentsToAcquirePropertyPlantAndEquipment,0001097864-26-000006,2026-02-09,onsemi
+ON,2025,2025-12-31,capex,341200000,PaymentsToAcquirePropertyPlantAndEquipment,0001097864-26-000006,2026-02-09,onsemi
+ON,2015,2015-12-31,cost_of_revenue,2302600000,CostOfRevenue,0001193125-18-051397,2018-02-21,onsemi
+ON,2016,2016-12-31,cost_of_revenue,2606400000,CostOfRevenue,0001193125-19-045025,2019-02-20,onsemi
+ON,2017,2017-12-31,cost_of_revenue,3507500000,CostOfRevenue,0001193125-20-041751,2020-02-19,onsemi
+ON,2018,2018-12-31,cost_of_revenue,3639600000,CostOfRevenue,0001628280-21-002219,2021-02-16,onsemi
+ON,2019,2019-12-31,cost_of_revenue,3544300000,CostOfRevenue,0001628280-22-002416,2022-02-14,onsemi
+ON,2020,2020-12-31,cost_of_revenue,3539200000,CostOfRevenue,0001628280-23-002350,2023-02-06,onsemi
+ON,2021,2021-12-31,cost_of_revenue,4025500000,CostOfRevenue,0001628280-24-003201,2024-02-05,onsemi
+ON,2022,2022-12-31,cost_of_revenue,4249000000,CostOfRevenue,0001628280-25-004557,2025-02-10,onsemi
+ON,2023,2023-12-31,cost_of_revenue,4369500000,CostOfRevenue,0001097864-26-000006,2026-02-09,onsemi
+ON,2024,2024-12-31,cost_of_revenue,3866200000,CostOfRevenue,0001097864-26-000006,2026-02-09,onsemi
+ON,2025,2025-12-31,cost_of_revenue,4011500000,CostOfRevenue,0001097864-26-000006,2026-02-09,onsemi
+ON,2015,2015-12-31,depreciation,201700000,Depreciation,0001193125-18-051397,2018-02-21,onsemi
+ON,2016,2016-12-31,depreciation,239600000,Depreciation,0001193125-19-045025,2019-02-20,onsemi
+ON,2017,2017-12-31,depreciation,325200000,Depreciation,0001193125-20-041751,2020-02-19,onsemi
+ON,2018,2018-12-31,depreciation,359300000,Depreciation,0001628280-21-002219,2021-02-16,onsemi
+ON,2019,2019-12-31,depreciation,409700000,Depreciation,0001628280-22-002416,2022-02-14,onsemi
+ON,2020,2020-12-31,depreciation,444100000,Depreciation,0001628280-23-002350,2023-02-06,onsemi
+ON,2021,2021-12-31,depreciation,436500000,Depreciation,0001628280-24-003201,2024-02-05,onsemi
+ON,2022,2022-12-31,depreciation,398100000,Depreciation,0001628280-25-004557,2025-02-10,onsemi
+ON,2023,2023-12-31,depreciation,485300000,Depreciation,0001097864-26-000006,2026-02-09,onsemi
+ON,2024,2024-12-31,depreciation,523600000,Depreciation,0001097864-26-000006,2026-02-09,onsemi
+ON,2025,2025-12-31,depreciation,548900000,Depreciation,0001097864-26-000006,2026-02-09,onsemi
+ON,2015,2015-12-31,diluted_shares,427800000,WeightedAverageNumberOfDilutedSharesOutstanding,0001193125-18-051397,2018-02-21,onsemi
+ON,2016,2016-12-31,diluted_shares,420000000,WeightedAverageNumberOfDilutedSharesOutstanding,0001193125-19-045025,2019-02-20,onsemi
+ON,2017,2017-12-31,diluted_shares,428300000,WeightedAverageNumberOfDilutedSharesOutstanding,0001193125-20-041751,2020-02-19,onsemi
+ON,2018,2018-12-31,diluted_shares,435900000,WeightedAverageNumberOfDilutedSharesOutstanding,0001628280-21-002219,2021-02-16,onsemi
+ON,2019,2019-12-31,diluted_shares,416000000,WeightedAverageNumberOfDilutedSharesOutstanding,0001628280-22-002416,2022-02-14,onsemi
+ON,2020,2020-12-31,diluted_shares,418800000,WeightedAverageNumberOfDilutedSharesOutstanding,0001628280-23-002350,2023-02-06,onsemi
+ON,2021,2021-12-31,diluted_shares,443800000,WeightedAverageNumberOfDilutedSharesOutstanding,0001628280-24-003201,2024-02-05,onsemi
+ON,2022,2022-12-31,diluted_shares,448200000,WeightedAverageNumberOfDilutedSharesOutstanding,0001628280-25-004557,2025-02-10,onsemi
+ON,2023,2023-12-31,diluted_shares,446800000,WeightedAverageNumberOfDilutedSharesOutstanding,0001097864-26-000006,2026-02-09,onsemi
+ON,2024,2024-12-31,diluted_shares,432700000,WeightedAverageNumberOfDilutedSharesOutstanding,0001097864-26-000006,2026-02-09,onsemi
+ON,2025,2025-12-31,diluted_shares,411800000,WeightedAverageNumberOfDilutedSharesOutstanding,0001097864-26-000006,2026-02-09,onsemi
+ON,2015,2015-12-31,gross_profit,1193200000,GrossProfit,0001193125-18-051397,2018-02-21,onsemi
+ON,2016,2016-12-31,gross_profit,1300500000,GrossProfit,0001193125-19-045025,2019-02-20,onsemi
+ON,2017,2017-12-31,gross_profit,2035600000,GrossProfit,0001193125-20-041751,2020-02-19,onsemi
+ON,2018,2018-12-31,gross_profit,2238700000,GrossProfit,0001628280-21-002219,2021-02-16,onsemi
+ON,2019,2019-12-31,gross_profit,1973600000,GrossProfit,0001628280-22-002416,2022-02-14,onsemi
+ON,2020,2020-12-31,gross_profit,1715800000,GrossProfit,0001628280-23-002350,2023-02-06,onsemi
+ON,2021,2021-12-31,gross_profit,2714300000,GrossProfit,0001628280-24-003201,2024-02-05,onsemi
+ON,2022,2022-12-31,gross_profit,4077200000,GrossProfit,0001628280-25-004557,2025-02-10,onsemi
+ON,2023,2023-12-31,gross_profit,3883500000,GrossProfit,0001097864-26-000006,2026-02-09,onsemi
+ON,2024,2024-12-31,gross_profit,3216100000,GrossProfit,0001097864-26-000006,2026-02-09,onsemi
+ON,2025,2025-12-31,gross_profit,1983900000,GrossProfit,0001097864-26-000006,2026-02-09,onsemi
+ON,2015,2015-12-31,operating_cash_flow,470600000,NetCashProvidedByUsedInOperatingActivities,0001193125-18-051397,2018-02-21,onsemi
+ON,2016,2016-12-31,operating_cash_flow,581100000,NetCashProvidedByUsedInOperatingActivities,0001193125-19-045025,2019-02-20,onsemi
+ON,2017,2017-12-31,operating_cash_flow,1094200000,NetCashProvidedByUsedInOperatingActivities,0001193125-20-041751,2020-02-19,onsemi
+ON,2018,2018-12-31,operating_cash_flow,1274200000,NetCashProvidedByUsedInOperatingActivities,0001628280-21-002219,2021-02-16,onsemi
+ON,2019,2019-12-31,operating_cash_flow,694700000,NetCashProvidedByUsedInOperatingActivities,0001628280-22-002416,2022-02-14,onsemi
+ON,2020,2020-12-31,operating_cash_flow,884300000,NetCashProvidedByUsedInOperatingActivities,0001628280-23-002350,2023-02-06,onsemi
+ON,2021,2021-12-31,operating_cash_flow,1782000000,NetCashProvidedByUsedInOperatingActivities,0001628280-24-003201,2024-02-05,onsemi
+ON,2022,2022-12-31,operating_cash_flow,2633100000,NetCashProvidedByUsedInOperatingActivities,0001628280-25-004557,2025-02-10,onsemi
+ON,2023,2023-12-31,operating_cash_flow,1977500000,NetCashProvidedByUsedInOperatingActivities,0001097864-26-000006,2026-02-09,onsemi
+ON,2024,2024-12-31,operating_cash_flow,1906400000,NetCashProvidedByUsedInOperatingActivities,0001097864-26-000006,2026-02-09,onsemi
+ON,2025,2025-12-31,operating_cash_flow,1759800000,NetCashProvidedByUsedInOperatingActivities,0001097864-26-000006,2026-02-09,onsemi
+ON,2015,2015-12-31,ppe_net,1274100000,PropertyPlantAndEquipmentNet,0001193125-17-062207,2017-02-28,onsemi
+ON,2016,2016-12-31,ppe_net,2159100000,PropertyPlantAndEquipmentNet,0001193125-18-051397,2018-02-21,onsemi
+ON,2017,2017-12-31,ppe_net,2279100000,PropertyPlantAndEquipmentNet,0001193125-19-045025,2019-02-20,onsemi
+ON,2018,2018-12-31,ppe_net,2549600000,PropertyPlantAndEquipmentNet,0001193125-20-041751,2020-02-19,onsemi
+ON,2019,2019-12-31,ppe_net,2591600000,PropertyPlantAndEquipmentNet,0001628280-21-002219,2021-02-16,onsemi
+ON,2020,2020-12-31,ppe_net,2512300000,PropertyPlantAndEquipmentNet,0001628280-22-002416,2022-02-14,onsemi
+ON,2021,2021-12-31,ppe_net,2524300000,PropertyPlantAndEquipmentNet,0001628280-23-002350,2023-02-06,onsemi
+ON,2022,2022-12-31,ppe_net,3450700000,PropertyPlantAndEquipmentNet,0001628280-24-003201,2024-02-05,onsemi
+ON,2023,2023-12-31,ppe_net,4401500000,PropertyPlantAndEquipmentNet,0001628280-25-004557,2025-02-10,onsemi
+ON,2024,2024-12-31,ppe_net,4361400000,PropertyPlantAndEquipmentNet,0001097864-26-000006,2026-02-09,onsemi
+ON,2025,2025-12-31,ppe_net,3369000000,PropertyPlantAndEquipmentNet,0001097864-26-000006,2026-02-09,onsemi
+ON,2015,2015-12-31,revenue,3495800000,Revenues,0001193125-18-051397,2018-02-21,onsemi
+ON,2016,2016-12-31,revenue,3906900000,RevenueFromContractWithCustomerExcludingAssessedTax,0001193125-19-045025,2019-02-20,onsemi
+ON,2017,2017-12-31,revenue,5543100000,RevenueFromContractWithCustomerExcludingAssessedTax,0001193125-20-041751,2020-02-19,onsemi
+ON,2018,2018-12-31,revenue,5878300000,RevenueFromContractWithCustomerExcludingAssessedTax,0001628280-21-002219,2021-02-16,onsemi
+ON,2019,2019-12-31,revenue,5517900000,RevenueFromContractWithCustomerExcludingAssessedTax,0001628280-22-002416,2022-02-14,onsemi
+ON,2020,2020-12-31,revenue,5255000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001628280-23-002350,2023-02-06,onsemi
+ON,2021,2021-12-31,revenue,6739800000,RevenueFromContractWithCustomerExcludingAssessedTax,0001628280-24-003201,2024-02-05,onsemi
+ON,2022,2022-12-31,revenue,8326200000,RevenueFromContractWithCustomerExcludingAssessedTax,0001628280-25-004557,2025-02-10,onsemi
+ON,2023,2023-12-31,revenue,8253000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001097864-26-000006,2026-02-09,onsemi
+ON,2024,2024-12-31,revenue,7082300000,RevenueFromContractWithCustomerExcludingAssessedTax,0001097864-26-000006,2026-02-09,onsemi
+ON,2025,2025-12-31,revenue,5995400000,RevenueFromContractWithCustomerExcludingAssessedTax,0001097864-26-000006,2026-02-09,onsemi
+TXN,2015,2015-12-31,capex,551000000,PaymentsToAcquirePropertyPlantAndEquipment,0001564590-18-002832,2018-02-22,Texas Instruments
+TXN,2016,2016-12-31,capex,531000000,PaymentsToAcquirePropertyPlantAndEquipment,0001564590-19-003839,2019-02-22,Texas Instruments
+TXN,2017,2017-12-31,capex,695000000,PaymentsToAcquirePropertyPlantAndEquipment,0000097476-20-000009,2020-02-20,Texas Instruments
+TXN,2018,2018-12-31,capex,1131000000,PaymentsToAcquirePropertyPlantAndEquipment,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2019,2019-12-31,capex,847000000,PaymentsToAcquirePropertyPlantAndEquipment,0000097476-22-000009,2022-02-04,Texas Instruments
+TXN,2020,2020-12-31,capex,649000000,PaymentsToAcquirePropertyPlantAndEquipment,0000097476-23-000007,2023-02-03,Texas Instruments
+TXN,2021,2021-12-31,capex,2462000000,PaymentsToAcquirePropertyPlantAndEquipment,0000097476-24-000007,2024-02-02,Texas Instruments
+TXN,2022,2022-12-31,capex,2797000000,PaymentsToAcquirePropertyPlantAndEquipment,0000097476-25-000007,2025-02-14,Texas Instruments
+TXN,2023,2023-12-31,capex,5071000000,PaymentsToAcquirePropertyPlantAndEquipment,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2024,2024-12-31,capex,4820000000,PaymentsToAcquirePropertyPlantAndEquipment,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2025,2025-12-31,capex,4550000000,PaymentsToAcquirePropertyPlantAndEquipment,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2015,2015-12-31,cost_of_revenue,5425000000,CostOfRevenue,0001564590-18-002832,2018-02-22,Texas Instruments
+TXN,2016,2016-12-31,cost_of_revenue,5113000000,CostOfGoodsAndServicesSold,0001564590-19-003839,2019-02-22,Texas Instruments
+TXN,2017,2017-12-31,cost_of_revenue,5347000000,CostOfGoodsAndServicesSold,0000097476-20-000009,2020-02-20,Texas Instruments
+TXN,2018,2018-12-31,cost_of_revenue,5507000000,CostOfGoodsAndServicesSold,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2019,2019-12-31,cost_of_revenue,5219000000,CostOfGoodsAndServicesSold,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2020,2020-12-31,cost_of_revenue,5192000000,CostOfGoodsAndServicesSold,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2021,2021-12-31,cost_of_revenue,5968000000,CostOfGoodsAndServicesSold,0000097476-24-000007,2024-02-02,Texas Instruments
+TXN,2022,2022-12-31,cost_of_revenue,6257000000,CostOfGoodsAndServicesSold,0000097476-25-000007,2025-02-14,Texas Instruments
+TXN,2023,2023-12-31,cost_of_revenue,6500000000,CostOfGoodsAndServicesSold,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2024,2024-12-31,cost_of_revenue,6547000000,CostOfGoodsAndServicesSold,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2025,2025-12-31,cost_of_revenue,7599000000,CostOfGoodsAndServicesSold,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2015,2015-12-31,depreciation,766000000,Depreciation,0001564590-18-002832,2018-02-22,Texas Instruments
+TXN,2016,2016-12-31,depreciation,605000000,Depreciation,0001564590-19-003839,2019-02-22,Texas Instruments
+TXN,2017,2017-12-31,depreciation,539000000,Depreciation,0000097476-20-000009,2020-02-20,Texas Instruments
+TXN,2018,2018-12-31,depreciation,590000000,Depreciation,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2019,2019-12-31,depreciation,708000000,Depreciation,0000097476-22-000009,2022-02-04,Texas Instruments
+TXN,2020,2020-12-31,depreciation,733000000,Depreciation,0000097476-23-000007,2023-02-03,Texas Instruments
+TXN,2021,2021-12-31,depreciation,755000000,Depreciation,0000097476-24-000007,2024-02-02,Texas Instruments
+TXN,2022,2022-12-31,depreciation,925000000,Depreciation,0000097476-25-000007,2025-02-14,Texas Instruments
+TXN,2023,2023-12-31,depreciation,1175000000,Depreciation,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2024,2024-12-31,depreciation,1508000000,Depreciation,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2025,2025-12-31,depreciation,1918000000,Depreciation,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2015,2015-12-31,diluted_shares,1043000000,WeightedAverageNumberOfDilutedSharesOutstanding,0001564590-18-002832,2018-02-22,Texas Instruments
+TXN,2016,2016-12-31,diluted_shares,1021000000,WeightedAverageNumberOfDilutedSharesOutstanding,0001564590-19-003839,2019-02-22,Texas Instruments
+TXN,2017,2017-12-31,diluted_shares,1012000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000097476-20-000009,2020-02-20,Texas Instruments
+TXN,2018,2018-12-31,diluted_shares,990000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2019,2019-12-31,diluted_shares,952000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000097476-22-000009,2022-02-04,Texas Instruments
+TXN,2020,2020-12-31,diluted_shares,933000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000097476-23-000007,2023-02-03,Texas Instruments
+TXN,2021,2021-12-31,diluted_shares,936000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000097476-24-000007,2024-02-02,Texas Instruments
+TXN,2022,2022-12-31,diluted_shares,926000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000097476-25-000007,2025-02-14,Texas Instruments
+TXN,2023,2023-12-31,diluted_shares,916000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2024,2024-12-31,diluted_shares,919000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2025,2025-12-31,diluted_shares,913000000,WeightedAverageNumberOfDilutedSharesOutstanding,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2015,2015-12-31,gross_profit,7575000000,GrossProfit,0001564590-18-002832,2018-02-22,Texas Instruments
+TXN,2016,2016-12-31,gross_profit,8257000000,GrossProfit,0001564590-19-003839,2019-02-22,Texas Instruments
+TXN,2017,2017-12-31,gross_profit,9614000000,GrossProfit,0000097476-20-000009,2020-02-20,Texas Instruments
+TXN,2018,2018-12-31,gross_profit,10277000000,GrossProfit,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2019,2019-12-31,gross_profit,9164000000,GrossProfit,0000097476-22-000009,2022-02-04,Texas Instruments
+TXN,2020,2020-12-31,gross_profit,9269000000,GrossProfit,0000097476-23-000007,2023-02-03,Texas Instruments
+TXN,2021,2021-12-31,gross_profit,12376000000,GrossProfit,0000097476-24-000007,2024-02-02,Texas Instruments
+TXN,2022,2022-12-31,gross_profit,13771000000,GrossProfit,0000097476-25-000007,2025-02-14,Texas Instruments
+TXN,2023,2023-12-31,gross_profit,11019000000,GrossProfit,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2024,2024-12-31,gross_profit,9094000000,GrossProfit,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2025,2025-12-31,gross_profit,10083000000,GrossProfit,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2016,2016-12-31,operating_cash_flow,4614000000,NetCashProvidedByUsedInOperatingActivities,0001564590-19-003839,2019-02-22,Texas Instruments
+TXN,2017,2017-12-31,operating_cash_flow,5363000000,NetCashProvidedByUsedInOperatingActivities,0000097476-20-000009,2020-02-20,Texas Instruments
+TXN,2018,2018-12-31,operating_cash_flow,7189000000,NetCashProvidedByUsedInOperatingActivities,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2019,2019-12-31,operating_cash_flow,6649000000,NetCashProvidedByUsedInOperatingActivities,0000097476-22-000009,2022-02-04,Texas Instruments
+TXN,2020,2020-12-31,operating_cash_flow,6139000000,NetCashProvidedByUsedInOperatingActivities,0000097476-23-000007,2023-02-03,Texas Instruments
+TXN,2021,2021-12-31,operating_cash_flow,8756000000,NetCashProvidedByUsedInOperatingActivities,0000097476-24-000007,2024-02-02,Texas Instruments
+TXN,2022,2022-12-31,operating_cash_flow,8720000000,NetCashProvidedByUsedInOperatingActivities,0000097476-25-000007,2025-02-14,Texas Instruments
+TXN,2023,2023-12-31,operating_cash_flow,6420000000,NetCashProvidedByUsedInOperatingActivities,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2024,2024-12-31,operating_cash_flow,6318000000,NetCashProvidedByUsedInOperatingActivities,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2025,2025-12-31,operating_cash_flow,7153000000,NetCashProvidedByUsedInOperatingActivities,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2015,2015-12-31,ppe_net,2596000000,PropertyPlantAndEquipmentNet,0001564590-18-002832,2018-02-22,Texas Instruments
+TXN,2016,2016-12-31,ppe_net,2512000000,PropertyPlantAndEquipmentNet,0001564590-18-002832,2018-02-22,Texas Instruments
+TXN,2017,2017-12-31,ppe_net,2664000000,PropertyPlantAndEquipmentNet,0001564590-19-003839,2019-02-22,Texas Instruments
+TXN,2018,2018-12-31,ppe_net,3183000000,PropertyPlantAndEquipmentNet,0000097476-20-000009,2020-02-20,Texas Instruments
+TXN,2019,2019-12-31,ppe_net,3303000000,PropertyPlantAndEquipmentNet,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2020,2020-12-31,ppe_net,3269000000,PropertyPlantAndEquipmentNet,0000097476-22-000009,2022-02-04,Texas Instruments
+TXN,2021,2021-12-31,ppe_net,5141000000,PropertyPlantAndEquipmentNet,0000097476-23-000007,2023-02-03,Texas Instruments
+TXN,2022,2022-12-31,ppe_net,6876000000,PropertyPlantAndEquipmentNet,0000097476-24-000007,2024-02-02,Texas Instruments
+TXN,2023,2023-12-31,ppe_net,9999000000,PropertyPlantAndEquipmentNet,0000097476-25-000007,2025-02-14,Texas Instruments
+TXN,2024,2024-12-31,ppe_net,11347000000,PropertyPlantAndEquipmentNet,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2025,2025-12-31,ppe_net,12320000000,PropertyPlantAndEquipmentNet,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2016,2016-12-31,revenue,13370000000,RevenueFromContractWithCustomerExcludingAssessedTax,0001564590-19-003839,2019-02-22,Texas Instruments
+TXN,2017,2017-12-31,revenue,14961000000,RevenueFromContractWithCustomerExcludingAssessedTax,0000097476-20-000009,2020-02-20,Texas Instruments
+TXN,2018,2018-12-31,revenue,15784000000,RevenueFromContractWithCustomerExcludingAssessedTax,0000097476-21-000006,2021-02-05,Texas Instruments
+TXN,2019,2019-12-31,revenue,14383000000,RevenueFromContractWithCustomerExcludingAssessedTax,0000097476-22-000009,2022-02-04,Texas Instruments
+TXN,2020,2020-12-31,revenue,14461000000,RevenueFromContractWithCustomerExcludingAssessedTax,0000097476-23-000007,2023-02-03,Texas Instruments
+TXN,2021,2021-12-31,revenue,18344000000,RevenueFromContractWithCustomerExcludingAssessedTax,0000097476-24-000007,2024-02-02,Texas Instruments
+TXN,2022,2022-12-31,revenue,20028000000,RevenueFromContractWithCustomerExcludingAssessedTax,0000097476-25-000007,2025-02-14,Texas Instruments
+TXN,2023,2023-12-31,revenue,17519000000,RevenueFromContractWithCustomerExcludingAssessedTax,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2024,2024-12-31,revenue,15641000000,RevenueFromContractWithCustomerExcludingAssessedTax,0000097476-26-000059,2026-02-06,Texas Instruments
+TXN,2025,2025-12-31,revenue,17682000000,RevenueFromContractWithCustomerExcludingAssessedTax,0000097476-26-000059,2026-02-06,Texas Instruments
