@@ -1,0 +1,21 @@
+# TI call transcripts and TI PDFs are LSEG/Refinitiv or TI content: kept local, never published
+data/raw/ti_docs/
+# Raw SEC downloads are large (about 20 MB); rebuild them with get_data.sh
+data/raw/sec/
+# Local working files
+*.db
+__pycache__/
+*.log
+.pytest_cache/
+.DS_Store
+~$*.xlsx
+.venv/
+# Raw model output holds long transcript excerpts: kept local. The final table keeps short quotes only.
+data/processed/guidance_raw.jsonl
+data/processed/guidance_validated.csv
+data/processed/guidance_raw_v1.jsonl
+# LinkedIn post assets live on the Mac only
+linkedin/
+
+# local Tableau test file, not part of the project
+tableau/ti_data_only_test.twb

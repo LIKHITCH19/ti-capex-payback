@@ -1,0 +1,8 @@
+pandas>=2.2
+pypdf>=4.0
+openpyxl>=3.1
+requests>=2.31
+pytest>=8.0
+matplotlib>=3.8
+reportlab>=4.0
+tableauhyperapi
