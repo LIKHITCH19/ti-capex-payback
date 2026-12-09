@@ -1,0 +1,62 @@
+row,human_correct,note
+0,0,no number
+1,1,correct statement
+2,1,correct statement
+3,0,reported 2024 result
+4,0,number not in the quote
+5,0,"reported free cash flow, not per share"
+6,1,correct statement
+7,1,correct statement
+8,1,correct statement
+9,0,"EPS, not free cash flow"
+10,0,no capex number
+11,1,correct statement
+12,1,correct statement
+13,0,"paraphrase, not in the transcript word for word"
+14,1,"2025 depreciation, correct year this time"
+15,0,no number
+16,1,correct statement
+17,0,"revenue framework, not capex"
+18,0,"customer capex, no number"
+19,1,correct statement
+20,1,correct statement
+21,0,no 2027 number given
+22,0,"capex to growth ratio, not dollars"
+23,1,correct statement
+24,1,correct; quote broken by a page header
+25,1,correct statement
+26,1,correct statement
+27,1,correct statement
+28,0,no 2027 number given
+29,0,no number
+30,1,correct statement
+31,1,multi-year average
+32,0,"10 to 15 percent of revenue, model turned it into dollars"
+33,1,correct statement
+34,0,tax credit example
+35,0,tax credit example
+36,0,tax credit example
+37,0,number not in the quote
+38,1,correct statement
+39,0,number not in the quote
+40,0,analyst question
+41,0,"this is the tax credit benefit, not capex"
+42,1,correct statement
+43,1,correct; quote not word for word
+44,1,correct statement
+45,0,no number
+46,1,duplicate
+47,1,correct; quote not word for word
+48,0,revenue framework
+49,1,correct
+50,0,no number
+51,0,depreciation labeled as capex
+52,1,correct; quote broken by a page header
+53,1,correct statement
+54,1,duplicate
+55,1,correct statement
+56,0,"close to $2 billion, model wrote 2 to 3"
+57,0,depreciation labeled as capex
+58,0,depreciation labeled as capex
+59,0,no number
+60,0,hypothetical example

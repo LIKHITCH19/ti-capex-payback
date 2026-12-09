@@ -1,0 +1,4 @@
+stage,rows,correct,precision_pct,true_statements_kept_by_rules
+Local model alone (qwen2.5:7b),64,29,45.3,
+After rule checks,19,17,89.5,17 of 25
+After hand review (final table),22,22,100.0,

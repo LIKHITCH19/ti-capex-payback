@@ -1,0 +1,8 @@
+call,call_date,metric,target_year,low,high,quote,why_recovered
+cmc_2023-02,2023-02-02,capex,2024,5.0,5.0,we expect CapEx to average around $5 billion per year from 2023 to 2026,multi-year range split into single years (row 31)
+cmc_2023-02,2023-02-02,capex,2026,5.0,5.0,we expect CapEx to average around $5 billion per year from 2023 to 2026,multi-year range split into single years (row 31)
+cmc_2024-02,2024-02-01,capex,2024,5.0,5.0,we plan to spend about $5 billion of CapEx per year from 2023 to 2026,multi-year range split into single years (row 38)
+cmc_2024-02,2024-02-01,capex,2025,5.0,5.0,we plan to spend about $5 billion of CapEx per year from 2023 to 2026,multi-year range split into single years (row 38)
+cmc_2025-02,2025-02-27,capex,2025,5.0,5.0,We are expecting CapEx in 2025 to be about $5 billion,model quote not word for word (row 43)
+cmc_2025-02,2025-02-27,fcf_per_share,2026,8.0,12.0,the range of free cash flow per share in 2026 is about $8 to $12,model quote not word for word (row 47)
+cmc_2025-02,2025-02-27,depreciation,2026,2.3,2.5,we expect to be at the lower half of that range. So call it $2.3 billion to $2.5 billion,quote broken by a page header (row 52)

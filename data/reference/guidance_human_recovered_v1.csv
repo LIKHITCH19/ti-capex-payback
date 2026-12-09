@@ -1,0 +1,7 @@
+call,call_date,metric,target_year,low,high,quote,why_recovered
+call_2023Q4,2024-01-23,capex,2026,5.0,5.0,"we expect to continue running at about $5 billion per year through 2026",model quote not word for word (row 1)
+cmc_2025-02,2025-02-27,fcf_per_share,2026,8.0,12.0,"the range of free cash flow per share in 2026 is about $8 to $12",model quote not word for word (row 45)
+cmc_2025-02,2025-02-27,depreciation,2026,2.3,2.5,"we expect to be at the lower half of that range. So call it $2.3 billion to $2.5 billion",metric named earlier than the context window (row 51)
+call_2025Q3,2025-10-21,depreciation,2026,2.3,2.7,"for next year, we've said $2.3 billion to $2.7 billion, but to be on the lower end of that range",year written as next year (row 14)
+cmc_2023-02,2023-02-02,capex,2023,5.0,5.0,"we expect CapEx to average around $5 billion per year from 2023 to 2026",multi-year range split into single years (row 32)
+cmc_2023-02,2023-02-02,capex,2024,5.0,5.0,"we expect CapEx to average around $5 billion per year from 2023 to 2026",multi-year range split into single years (row 32)

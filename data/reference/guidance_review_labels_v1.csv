@@ -1,0 +1,65 @@
+row,human_correct,note
+0,0,"reported or mislabeled, not fcf per share guidance"
+1,1,correct statement
+2,0,number is not capex guidance
+3,1,correct statement
+4,1,correct statement
+5,1,correct statement
+6,1,correct statement
+7,1,correct statement
+8,1,correct statement
+9,1,correct statement
+10,1,correct statement
+11,1,correct statement
+12,0,"question by analyst, number misread"
+13,0,2025 depreciation labeled as 2026
+14,1,correct statement
+15,0,no number
+16,0,"revenue framework, not capex"
+17,0,not TI capex
+18,0,reported 2025 result
+19,0,"reported free cash flow, not per share"
+20,1,correct statement
+21,1,correct statement
+22,0,not a guidance number
+23,1,correct statement
+24,0,"customer capex, not TI"
+25,0,"EPS, not free cash flow"
+26,0,"trailing free cash flow, not per share guidance"
+27,1,correct statement
+28,0,"capex to depreciation ratio, not dollars"
+29,0,"backend comment, not 2027 capex guidance"
+30,0,management declined to give a number
+31,1,correct statement
+32,1,correct statement
+33,0,"10 to 15 percent of revenue, model turned it into dollars"
+34,1,correct statement
+35,0,"10 to 15 percent of revenue, model turned it into dollars"
+36,1,correct statement
+37,0,no number
+38,1,correct statement
+39,0,"tax credit example, not guidance"
+40,0,"tax credit example, not guidance"
+41,0,"analyst paraphrase, not management guidance"
+42,0,"general statement, numbers not in quote"
+43,1,correct statement
+44,1,correct statement
+45,1,correct statement
+46,0,"floor discussion, not a guided range"
+47,0,repeat of floor discussion
+48,0,"free cash flow margin target, not per share"
+49,1,correct statement
+50,0,"floor of long lead items, not full year guidance"
+51,1,correct statement
+52,1,correct statement
+53,1,correct statement
+54,0,"refers to the old plan, number not in quote"
+55,0,reported 2025 operating cash flow
+56,1,correct statement
+57,1,correct statement
+58,0,quote paraphrased
+59,0,tax credit arithmetic
+60,0,"answer is about 2026, model labeled 2027"
+61,0,hypothetical from analyst
+62,0,"capex as percent of revenue, not dollars"
+63,0,"this is depreciation, model labeled it capex"
