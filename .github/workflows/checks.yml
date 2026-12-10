@@ -1,0 +1,23 @@
+name: data checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Rebuild SQLite from the committed CSVs
+        run: python src/load_sec.py
+      - name: Rebuild the scorecard and run the SQL analysis
+        run: |
+          python src/scorecard.py
+          python src/run_sql.py
+      - name: Run every data quality and model check
+        run: python -m pytest -q tests
