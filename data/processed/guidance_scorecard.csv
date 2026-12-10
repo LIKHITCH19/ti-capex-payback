@@ -1,0 +1,9 @@
+metric,target_year,first_guide_date,first_low,first_high,last_guide_date,last_low,last_high,times_guided,actual,actual_status,actual_vs_first_mid_pct,actual_vs_last_mid_pct,in_last_range
+capex,2023,2023-02-02,5.0,5.0,2023-02-02,5.0,5.0,1,5.071,full year,1.4,1.4,True
+capex,2024,2023-02-02,5.0,5.0,2024-02-01,5.0,5.0,2,4.82,full year,-3.6,-3.6,True
+capex,2025,2024-02-01,5.0,5.0,2025-02-27,5.0,5.0,3,4.55,full year,-9.0,-9.0,False
+capex,2026,2023-02-02,5.0,5.0,2026-10-21,2.0,3.0,10,1.653,3 quarters reported,,,
+depreciation,2024,2024-01-23,1.5,1.8,2024-01-23,1.5,1.8,1,1.508,full year,-8.6,-8.6,True
+depreciation,2025,2023-02-02,2.5,2.5,2025-10-21,1.8,2.0,3,1.918,full year,-23.3,0.9,True
+depreciation,2026,2025-01-23,2.3,2.7,2026-01-27,2.2,2.4,5,1.643,3 quarters reported,,,
+fcf_per_share,2026,2025-02-27,8.0,12.0,2026-04-21,8.0,8.0,3,7.701,3 quarters reported,,,
