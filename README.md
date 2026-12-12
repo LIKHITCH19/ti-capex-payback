@@ -46,7 +46,7 @@ Made on December 2, 2026, with data through Q3 2026 (the last quarter TI had rep
 ```
 get_data.sh                SEC company facts for TI, ADI, MCHP, NXPI, ON (needs your contact email, per SEC rules)
 src/load_sec.py            tidy annual and quarterly tables, SQLite views (sql/01_views.sql)
-tests/                     49 checks: SEC values tie to TI's published figures, quarters sum to years,
+tests/                     50 checks: SEC values tie to TI's published figures, quarters sum to years,
                            TI's trailing free cash flow of $8,422M rebuilds to the dollar, model matches engine
 src/extract_guidance.py    local LLM (qwen2.5:7b on Ollama) pulls capex, depreciation and free cash flow
                            per share guidance from 13 TI call transcripts (2023 to 2026), with exact quotes
